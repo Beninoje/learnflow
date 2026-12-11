@@ -34,4 +34,4 @@ NEXT_PUBLIC_APP_NAME="LearnFlow"
 NEXT_PUBLIC_APP_URL="http://localhost:3000"
 ```
 
-Open [http://localhost:3000](http://localhost:3000). The product preview lives at [http://localhost:3000/dashboard](http://localhost:3000/dashboard).
+Open [https://learnflow.bnoje.com](learnflow.bnoje.com).
