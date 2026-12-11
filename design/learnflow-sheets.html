@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LearnFlow — Design sheets</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --canvas: #1e1e1e;
+      --label: #b4b4b4;
+      --muted: #8a8a8a;
+      --line: #3a3a3a;
+      --ink: #f3f3f3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+    }
+    main {
+      width: min(1680px, calc(100% - 80px));
+      margin: 0 auto;
+      padding: 72px 0 120px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+    }
+    header p {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    section { margin-top: 64px; }
+    h2 {
+      margin: 0 0 20px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px 36px;
+    }
+    .grid.single { grid-template-columns: 1fr; }
+    figure { margin: 0; }
+    figcaption {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 8px;
+      font-size: 12px;
+      color: var(--label);
+    }
+    figcaption span:last-child { color: var(--muted); }
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--line);
+      border-radius: 2px;
+    }
+    .foundations {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 36px;
+    }
+    .swatches, .type {
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      padding: 20px;
+    }
+    .swatch-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .swatch b {
+      display: block;
+      height: 56px;
+      border-radius: 6px;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .swatch span, .type p {
+      display: block;
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--label);
+      line-height: 1.4;
+    }
+    .type h3 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: -0.03em;
+      font-weight: 650;
+    }
+    .type .body {
+      margin-top: 16px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>LearnFlow</h1>
+      <p>Desktop frames, 1440 × 900. The PNGs in <code>design/frames</code> are the same artboards — drag that folder into a Figma file to place them as frames.</p>
+    </header>
+
+    <section>
+      <h2>Foundations</h2>
+      <div class="foundations">
+        <div class="swatches">
+          <div class="swatch-row">
+            <div class="swatch"><b style="background:#0055FF"></b><span>Primary<br>#0055FF</span></div>
+            <div class="swatch"><b style="background:#f4f6fb"></b><span>Light canvas<br>#F4F6FB</span></div>
+            <div class="swatch"><b style="background:#101428"></b><span>Light ink<br>#101428</span></div>
+            <div class="swatch"><b style="background:#010104"></b><span>Dark canvas<br>#010104</span></div>
+          </div>
+        </div>
+        <div class="type">
+          <h3>Learning built into everyday work</h3>
+          <p class="body">Headings are Satoshi. Body copy is Inter. The mark is a rising three-step path, used in blue on the wordmark and in white on the primary tile.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Marketing</h2>
+      <div class="grid">
+        <figure>
+          <figcaption><span>Marketing / Home — Dark</span><span>1440 × 900</span></figcaption>
+          <img src="frames/01-marketing-dark.png" alt="LearnFlow marketing home in dark mode" />
+        </figure>
+        <figure>
+          <figcaption><span>Marketing / Home — Light</span><span>1440 × 900</span></figcaption>
+          <img src="frames/02-marketing-light.png" alt="LearnFlow marketing home in light mode" />
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>App</h2>
+      <div class="grid">
+        <figure>
+          <figcaption><span>App / Overview — Dark</span><span>1440 × 900</span></figcaption>
+          <img src="frames/03-overview-dark.png" alt="Overview in dark mode" />
+        </figure>
+        <figure>
+          <figcaption><span>App / Overview — Light</span><span>1440 × 900</span></figcaption>
+          <img src="frames/04-overview-light.png" alt="Overview in light mode" />
+        </figure>
+        <figure>
+          <figcaption><span>App / Courses</span><span>1440 × 900</span></figcaption>
+          <img src="frames/05-courses.png" alt="Course catalog" />
+        </figure>
+        <figure>
+          <figcaption><span>App / Course — New Hire Onboarding</span><span>1440 × 900</span></figcaption>
+          <img src="frames/06-course.png" alt="New Hire Onboarding course" />
+        </figure>
+        <figure>
+          <figcaption><span>App / Lesson</span><span>1440 × 900</span></figcaption>
+          <img src="frames/07-lesson.png" alt="Lesson player" />
+        </figure>
+        <figure>
+          <figcaption><span>App / Assignments</span><span>1440 × 900</span></figcaption>
+          <img src="frames/08-assignments.png" alt="Assignments" />
+        </figure>
+        <figure>
+          <figcaption><span>App / Paths</span><span>1440 × 900</span></figcaption>
+          <img src="frames/09-paths.png" alt="Learning paths" />
+        </figure>
+        <figure>
+          <figcaption><span>App / Cohort</span><span>1440 × 900</span></figcaption>
+          <img src="frames/10-cohort.png" alt="Cohort progress" />
+        </figure>
+        <figure>
+          <figcaption><span>App / Notifications</span><span>1440 × 900</span></figcaption>
+          <img src="frames/11-notifications.png" alt="Notifications" />
+        </figure>
+        <figure>
+          <figcaption><span>App / Profile</span><span>1440 × 900</span></figcaption>
+          <img src="frames/12-profile.png" alt="Avery Cole profile" />
+        </figure>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
