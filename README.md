@@ -34,4 +34,4 @@ NEXT_PUBLIC_APP_NAME="LearnFlow"
 NEXT_PUBLIC_APP_URL="http://localhost:3000"
 ```
 
-Open [https://learnflow.bnoje.com](learnflow.bnoje.com).
+Open [https://learnflow.bnoje.com](https://learnflow.bnoje.com).
